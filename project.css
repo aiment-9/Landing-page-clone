@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+   font-family: "Poppins";
+   padding: 0;
+   margin: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    width: 100%;
+    height: 100%;
+}
+
+main {
+    width: 100%;
+     background-color: #d5ff3f;
+}
+
+nav {
+    padding: 60px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.part1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+nav a{
+    font-size: 25px;
+    text-decoration: none;
+    color: black;
+    
+}
+
+section{
+    padding: 50px 100px;
+}
+
+section .hero-text1 {
+     display: flex;
+     align-items: flex-start;
+     justify-content: space-between;
+}
+
+.hero-text1 h1 {
+    font-size: 140px;
+    text-transform: uppercase;
+    line-height: 100px;
+     font-weight: 900;
+}
+
+.hero-text1 .video {
+     height: 70px;
+     width: 300px;
+     background-color: rgb(66, 66, 66);
+     border-radius: 40px;
+     background-image: url(https://images.pexels.com/photos/1530423/pexels-photo-1530423.jpeg?w=1260&h=750&dpr=1);
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     padding: 5px;
+}
+
+.video .play {
+     height: 60px;
+     width: 60px;
+     background-color: rgb(2, 2, 2);
+     border-radius: 70px;
+     border: 2px white solid;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+
+.play i{
+    color: #d5ff3f;
+    font-size: 35px;
+}
+
+
+section .hero-text2 {
+    margin-top: 25px ;
+     display: flex;
+     align-items: flex-start;
+     justify-content: space-between;
+}
+
+.hero-text2 h1 {
+    font-size: 140px;
+    text-transform: uppercase;
+    line-height: 100px;
+     font-weight: 900;
+}
+
+.hero-text2 p {
+     width: 600px;
+     font-size: 20px;
+     font-weight: 20px;
+}
+
+section .hero-badge{
+     display: flex;
+     align-items: center;
+     gap: 15px;
+}
+
+.hero-badge .hero-text3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 15px;
+    margin-top: 50px;
+    height: 40px;
+    width: 250px;
+    border-radius: 40px;
+     border: 2px rgb(27, 26, 26) solid;
+
+}
+
+.hero-text3 p {
+    font-size: 20px; 
+}
+
+
+.hero-badge .hero-text4 {
+     display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 15px;
+    margin-top: 50px;
+    height: 40px;
+    width: 250px;
+    border-radius: 40px;
+     border: 2px rgb(27, 26, 26) solid;
+
+}
+
+.hero-text4 p {
+    font-size: 20px; 
+}
+
+
+
+.image {
+    width: 90%;
+    height: 700px;
+    border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+    margin-top: 3%;
+      margin-left: 5.5%;
+      background-image: url(https://das-grune.barvian.me/_app/immutable/assets/ballerina.5ea93aa5.jpg);
+      position: relative;
+}
+
+.image .arrow {
+    height: 130px;
+    width: 130px;
+    background-color: black;
+    border-radius: 50%;
+    border: 4px rgb(61, 58, 58) solid;
+    position: absolute;
+    top: -5%;
+    right: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrow i {
+    color: #d5ff3f;
+    font-size: 80px;
+}
